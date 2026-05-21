@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tap Taste — Digital Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav-logo">
+      <span class="tt-tap">TAP</span><span class="tt-taste">TASTE</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#work">Work</a></li>
+      <li><a href="#landings">Landing Pages</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact" class="nav-cta">Let's Talk</a></li>
+    </ul>
+    <button class="burger" id="burger">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mob-menu" id="mobMenu">
+    <a href="#work">Work</a>
+    <a href="#landings">Landing Pages</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-glow"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="dot"></span> Cairo-Based Digital Studio
+      </div>
+      <h1 class="hero-h1">
+        <span class="line reveal d1">We Build</span>
+        <span class="line serif italic reveal d2">Remarkable</span>
+        <span class="line reveal d3">Websites</span>
+      </h1>
+      <p class="hero-p reveal d4">
+        From schools across the Middle East to iconic food brands — we turn ideas into digital experiences people remember.
+      </p>
+      <div class="hero-actions reveal d5">
+        <a href="#work" class="btn-gold">View Our Work</a>
+        <div class="hero-nums">
+          <div class="hnum"><strong>9+</strong><span>Projects</span></div>
+          <div class="hnum"><strong>4</strong><span>Live Sites</span></div>
+          <div class="hnum"><strong>5</strong><span>Landing Pages</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- HERO PREVIEW STRIP -->
+    <div class="hero-strip reveal d6">
+      <div class="strip-track">
+        <img src="./img/website1.png" alt="EMEP" />
+        <img src="./img/website2.png" alt="Victory Toss" />
+        <img src="./img/website3.png" alt="CHAIRS" />
+        <img src="./img/website4.png" alt="Brazilian Coffee" />
+        <img src="./img/landing4.jpg" alt="Burger Kingdom LP" />
+        <img src="./img/landing5.png" alt="Sushi Kingdom LP" />
+        <!-- duplicate for loop -->
+        <img src="./img/website1.png" alt="EMEP" />
+        <img src="./img/website2.png" alt="Victory Toss" />
+        <img src="./img/website3.png" alt="CHAIRS" />
+        <img src="./img/website4.png" alt="Brazilian Coffee" />
+        <img src="./img/landing4.jpg" alt="Burger Kingdom LP" />
+        <img src="./img/landing5.png" alt="Sushi Kingdom LP" />
+      </div>
+    </div>
+
+    <div class="scroll-hint reveal d6">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== WORK ===== -->
+  <section class="work" id="work">
+    <div class="section-intro reveal">
+      <span class="label">Selected Work</span>
+      <h2>Full Websites</h2>
+    </div>
+
+    <!-- PROJECT 1: EMEP -->
+    <article class="project" id="p1">
+      <div class="project-img reveal">
+        <div class="img-wrap">
+          <img src="./img/website1.png" alt="EMEP Schools Website" loading="lazy" />
+          <div class="img-overlay">
+            <a href="https://ezz-elmallah.github.io/EMEP_Company_project/" target="_blank" class="overlay-btn">
+              View Live Site ↗
+            </a>
+          </div>
+        </div>
+        <div class="proj-num">01</div>
+      </div>
+      <div class="project-info reveal d2">
+        <span class="proj-tag">Education · Middle East</span>
+        <h3 class="proj-title">E.M.E.P Schools</h3>
+        <p class="proj-desc">
+          A prestigious education network that owns 5+ schools across Egypt and Saudi Arabia. We built a refined, elegant corporate platform — warm tones, school logos displayed with pride, and a structure that communicates institutional authority and trust.
+        </p>
+        <div class="proj-pills">
+          <span>Egypt 🇪🇬</span>
+          <span>Saudi Arabia 🇸🇦</span>
+          <span>5+ Schools</span>
+          <span>Corporate Web</span>
+        </div>
+        <a href="https://ezz-elmallah.github.io/EMEP_Company_project/" target="_blank" class="proj-link">
+          Visit Live Site
+          <svg viewBox="0 0 20 20"><path d="M4 16L16 4M16 4H6M16 4v10" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+        </a>
+      </div>
+    </article>
+
+    <!-- PROJECT 2: Victory Toss -->
+    <article class="project project-flip" id="p2">
+      <div class="project-img reveal">
+        <div class="img-wrap">
+          <img src="./img/website2.png" alt="Victory Toss Website" loading="lazy" />
+          <div class="img-overlay">
+            <a href="https://ezz-elmallah.github.io/VictoryToss/" target="_blank" class="overlay-btn">
+              View Live Site ↗
+            </a>
+          </div>
+        </div>
+        <div class="proj-num">02</div>
+      </div>
+      <div class="project-info reveal d2">
+        <span class="proj-tag">Sports · E-Commerce</span>
+        <h3 class="proj-title">Victory Toss</h3>
+        <p class="proj-desc">
+          Premium custom cornhole boards, built for champions. We crafted a bold, dark-gold brand experience — dramatic typography, product-first layout, and a shop-now energy that turns visitors into buyers. Handcrafted excellence, digitally delivered.
+        </p>
+        <div class="proj-pills">
+          <span>Custom Products</span>
+          <span>E-Commerce</span>
+          <span>Brand Identity</span>
+          <span>Dark Theme</span>
+        </div>
+        <a href="https://ezz-elmallah.github.io/VictoryToss/" target="_blank" class="proj-link">
+          Visit Live Site
+          <svg viewBox="0 0 20 20"><path d="M4 16L16 4M16 4H6M16 4v10" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+        </a>
+      </div>
+    </article>
+
+    <!-- PROJECT 3: CHAIRS -->
+    <article class="project" id="p3">
+      <div class="project-img reveal">
+        <div class="img-wrap">
+          <img src="./img/website3.png" alt="CHAIRS 3D Modeling Website" loading="lazy" />
+          <div class="img-overlay">
+            <a href="https://ezz-elmallah.github.io/CHRMN_Work_ShowCase/" target="_blank" class="overlay-btn">
+              View Live Site ↗
+            </a>
+          </div>
+        </div>
+        <div class="proj-num">03</div>
+      </div>
+      <div class="project-info reveal d2">
+        <span class="proj-tag">3D Design · Portfolio</span>
+        <h3 class="proj-title">CHAIRS' Weblair</h3>
+        <p class="proj-desc">
+          A showcase portfolio for a 3D modeling studio. Deep navy, glowing purple accents, and a cinematic atmosphere that makes every model look like a blockbuster render. Available for hire — and impossible to forget.
+        </p>
+        <div class="proj-pills">
+          <span>3D Modeling</span>
+          <span>Portfolio</span>
+          <span>Dark Cinematic</span>
+          <span>Game Design</span>
+        </div>
+        <a href="https://ezz-elmallah.github.io/CHRMN_Work_ShowCase/" target="_blank" class="proj-link">
+          Visit Live Site
+          <svg viewBox="0 0 20 20"><path d="M4 16L16 4M16 4H6M16 4v10" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+        </a>
+      </div>
+    </article>
+
+    <!-- PROJECT 4: Brazilian Coffee -->
+    <article class="project project-flip" id="p4">
+      <div class="project-img reveal">
+        <div class="img-wrap">
+          <img src="./img/website4.png" alt="Brazilian Coffee Stores Website" loading="lazy" />
+          <div class="img-overlay">
+            <a href="https://taptaste-egypt.github.io/BrazillianCoffeeStores/" target="_blank" class="overlay-btn">
+              View Live Site ↗
+            </a>
+          </div>
+        </div>
+        <div class="proj-num">04</div>
+      </div>
+      <div class="project-info reveal d2">
+        <span class="proj-tag">F&B · Heritage Brand</span>
+        <h3 class="proj-title">Brazilian Coffee Stores</h3>
+        <p class="proj-desc">
+          A beloved coffee chain with roots since 1929. We built a warm, inviting hub — menu, mini games, branch locations, social links — all wrapped in a signature cream palette that feels as cozy as the first sip. Even says "Powered by TapTaste" at the bottom.
+        </p>
+        <div class="proj-pills">
+          <span>Est. 1929</span>
+          <span>Multi-Branch</span>
+          <span>Menu + Games</span>
+          <span>Warm Aesthetic</span>
+        </div>
+        <a href="https://taptaste-egypt.github.io/BrazillianCoffeeStores/" target="_blank" class="proj-link">
+          Visit Live Site
+          <svg viewBox="0 0 20 20"><path d="M4 16L16 4M16 4H6M16 4v10" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+        </a>
+      </div>
+    </article>
+  </section>
+
+  <!-- ===== IN PROGRESS ===== -->
+  <section class="inprogress-section reveal">
+    <div class="ip-label"><span class="live-dot"></span> Currently In Development</div>
+    <div class="ip-wrap">
+      <div class="ip-img">
+        <img src="./img/inprogress.png" alt="Burger Kingdom — In Progress" />
+        <div class="ip-badge">In Progress</div>
+      </div>
+      <div class="ip-text">
+        <span class="proj-tag">QSR · Cairo, Egypt · Est. 2018</span>
+        <h3>Burger Kingdom</h3>
+        <p>Where fire meets flavor. This bold, dark-orange brand experience is currently under active construction — featuring a dramatic 3D burger hero, full menu, specials, and an ORDER NOW flow that makes hunger unavoidable.</p>
+        <div class="ip-progress">
+          <div class="ip-bar">
+            <div class="ip-fill" data-width="68"></div>
+          </div>
+          <span>68% Complete</span>
+        </div>
+        <div class="proj-pills">
+          <span>🍔 Burger Brand</span>
+          <span>Cairo, Egypt</span>
+          <span>Dark + Orange</span>
+          <span>Full Website</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LANDING PAGES ===== -->
+  <section class="landings" id="landings">
+    <div class="section-intro reveal">
+      <span class="label">Conversion-First Design</span>
+      <h2>Landing Pages</h2>
+    </div>
+
+    <div class="lp-grid">
+
+      <div class="lp-card reveal" style="--d:0ms">
+        <div class="lp-img-wrap">
+          <img src="./img/landing1.png" alt="Pasta Rico Landing Page" loading="lazy" />
+          <div class="lp-hover">
+            <span>Pasta Rico</span>
+          </div>
+        </div>
+        <div class="lp-info">
+          <span class="lp-tag">Food & Dining</span>
+          <h4>Pasta Rico</h4>
+          <p>Dark, moody, and delicious. A link-in-bio style landing page with menu access, social links, and appetite-first design.</p>
+        </div>
+      </div>
+
+      <div class="lp-card reveal" style="--d:80ms">
+        <div class="lp-img-wrap mobile-frame">
+          <img src="./img/landing2.png" alt="M.A.P Landing Page" loading="lazy" />
+          <div class="lp-hover">
+            <span>M.A.P</span>
+          </div>
+        </div>
+        <div class="lp-info">
+          <span class="lp-tag">Import · Export · B2B</span>
+          <h4>M.A.P</h4>
+          <p>Mechanical Auto Parts — an international corporation. Dark, authoritative, and global. Multi-channel contact with a world-map logo that means business.</p>
+        </div>
+      </div>
+
+      <div class="lp-card reveal" style="--d:160ms">
+        <div class="lp-img-wrap mobile-frame">
+          <img src="./img/landing3.png" alt="Brazilian Coffee Landing Page" loading="lazy" />
+          <div class="lp-hover">
+            <span>Brazilian Coffee</span>
+          </div>
+        </div>
+        <div class="lp-info">
+          <span class="lp-tag">F&B · Mobile-First</span>
+          <h4>Brazilian Coffee</h4>
+          <p>A focused mobile landing companion — same warm cream palette, streamlined for social traffic and quick branch discovery.</p>
+        </div>
+      </div>
+
+      <div class="lp-card reveal" style="--d:240ms">
+        <div class="lp-img-wrap mobile-frame">
+          <img src="./img/landing4.jpg" alt="Burger Kingdom Landing Page" loading="lazy" />
+          <div class="lp-hover">
+            <span>Burger Kingdom</span>
+          </div>
+        </div>
+        <div class="lp-info">
+          <span class="lp-tag">QSR · Dark Theme</span>
+          <h4>Burger Kingdom</h4>
+          <p>Crown logo, mouthwatering burger photography, and direct links to masterpieces, ratings, and social. Dark and irresistible.</p>
+        </div>
+      </div>
+
+      <div class="lp-card reveal" style="--d:320ms">
+        <div class="lp-img-wrap mobile-frame">
+          <img src="./img/landing5.png" alt="Sushi Kingdom Landing Page" loading="lazy" />
+          <div class="lp-hover">
+            <span>Sushi Kingdom</span>
+          </div>
+        </div>
+        <div class="lp-info">
+          <span class="lp-tag">Japanese Cuisine · Artistry</span>
+          <h4>Sushi Kingdom</h4>
+          <p>Oceanic opulence, crafted with love. A parchment-toned landing with illustrated sushi art, menu, reservations, and a loyalty world to join.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="about-inner">
+      <div class="about-left reveal">
+        <span class="label">Who We Are</span>
+        <h2 class="about-h2">We are <em>Tap Taste</em>.<br/>We make the<br/>internet taste better.</h2>
+        <p>Based in Cairo, Egypt — we are a dedicated web design and development studio obsessed with one thing: building websites that look extraordinary and perform even better. Every pixel has a purpose. Every project gets our full obsession.</p>
+        <p>From educational giants spanning two countries to century-old coffee brands and bold burger chains — we bring the same ferocity and craft to every single brief.</p>
+      </div>
+      <div class="about-right reveal d2">
+        <div class="stats-grid">
+          <div class="sg-item">
+            <strong>9+</strong>
+            <span>Projects Delivered</span>
+          </div>
+          <div class="sg-item">
+            <strong>4</strong>
+            <span>Full Websites Live</span>
+          </div>
+          <div class="sg-item">
+            <strong>5</strong>
+            <span>Landing Pages</span>
+          </div>
+          <div class="sg-item">
+            <strong>2</strong>
+            <span>Countries Served</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="services reveal d3">
+      <div class="svc"><div class="svc-n">01</div><h4>Web Design</h4><p>Visually striking, pixel-perfect designs tailored to your brand and audience.</p></div>
+      <div class="svc"><div class="svc-n">02</div><h4>Front-End Dev</h4><p>Clean, fast, responsive code that works flawlessly on every device.</p></div>
+      <div class="svc"><div class="svc-n">03</div><h4>Landing Pages</h4><p>High-converting focused pages engineered to turn visitors into customers.</p></div>
+      <div class="svc"><div class="svc-n">04</div><h4>Brand Identity</h4><p>Translating your brand story into memorable, cohesive digital experiences.</p></div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <div class="contact-left reveal">
+        <span class="label">Start a Project</span>
+        <h2>Have something<br/>in mind?</h2>
+        <p>We'd love to hear about your next project. Let's build something remarkable together.</p>
+      </div>
+      <div class="contact-right reveal d2">
+        <a href="mailto:hello@taptaste.studio" class="btn-big-gold">
+          Get In Touch
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <p class="contact-email">taptaste1st@gmail.com</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="tt-tap">TAP</span><span class="tt-taste">TASTE</span>
+        <p>Alexandria-Based Digital Studio</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="#work">Work</a>
+        <a href="#landings">Landing Pages</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p class="footer-copy">© 2026 Tap Taste. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
